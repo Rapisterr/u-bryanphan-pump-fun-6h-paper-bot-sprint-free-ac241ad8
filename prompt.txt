@@ -1,0 +1,11 @@
+Build a deterministic pump.fun paper-trading bot in main.py.
+Use only the Python standard library and the kit's makefun_bot shim.
+Buy only clean launches in their first 3 slots: real SOL 0.3-30,
+creator buy at most 2.5 SOL, creator has not sold, exactly two
+distinct non-creator buyers, no big outside sell.
+Stake 0.25 SOL per coin, one buy per coin, never add.
+Exit whole: take profit +40%, stop loss -3% of cost,
+60-slot max hold, or at once if the creator sells.
+Sell in one order, never split orders.
+No clock, no randomness, no network, no file reads.
+Keep stdout for protocol replies only; diagnostics to stderr.
